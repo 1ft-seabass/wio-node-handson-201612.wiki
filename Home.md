@@ -1,0 +1,26 @@
+こちらは、Wio Nodeハンズオン2016のトップページです。
+
+参加される方への事前情報などを取りまとめていきます。
+
+# connpass
+
+あとでリンクを貼る
+
+# 事前準備
+
+## Wio Nodeのアカウントを作る
+
+Wio Nodeのデバイスとアプリの設定は以下を参考に対応ください。
+
+**注意点としては、GoogleアカウントといったSNSログインをしてしまうと後々のトークン取得がやりづらいので、EmailとPasswordでサインアップしましょう！**
+
+Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (4/6)：CodeZine（コードジン）
+http://codezine.jp/article/detail/9624?p=4
+
+## enebularのアカウント登録をする
+
+https://enebular.com/
+
+よりアカウント登録。
+
+GitHubアカウント、Herokuアカウント、Salesforceアカウントで登録しましょう。
