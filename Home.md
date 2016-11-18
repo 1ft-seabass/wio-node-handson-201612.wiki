@@ -14,8 +14,7 @@ Wio Nodeのデバイスとアプリの設定は以下を参考に対応くださ
 
 **注意点としては、GoogleアカウントといったSNSログインをしてしまうと後々のトークン取得がやりづらいので、EmailとPasswordでサインアップしましょう！**
 
-Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (4/6)：CodeZine（コードジン）
-http://codezine.jp/article/detail/9624?p=4
+[Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (4/6)：CodeZine（コードジン）](http://codezine.jp/article/detail/9624?p=4)
 
 ## enebularのアカウント登録をする
 
