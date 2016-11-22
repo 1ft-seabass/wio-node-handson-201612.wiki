@@ -8,7 +8,7 @@
 
 # 事前準備
 
-## Wio Nodeのアカウントを作る
+## Wio Nodeのアカウントを作りましょう
 
 Wio Nodeのデバイスとアプリの設定は以下を参考に対応ください。
 
@@ -16,10 +16,8 @@ Wio Nodeのデバイスとアプリの設定は以下を参考に対応くださ
 
 [Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (4/6)：CodeZine（コードジン）](http://codezine.jp/article/detail/9624?p=4)
 
-## enebularのアカウント登録をする
+## enebularのアカウント登録をしましょう
 
 https://enebular.com/
 
-よりアカウント登録。
-
-GitHubアカウント、Herokuアカウント、Salesforceアカウントで登録しましょう。
+よりアカウント登録します。GitHubアカウント、Herokuアカウント、Salesforceアカウントで登録できるので登録しましょう。
