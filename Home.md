@@ -23,3 +23,5 @@ Wio Nodeのデバイスとアプリの設定は以下を参考に対応くださ
 https://enebular.com/
 
 よりアカウント登録します。GitHubアカウント、Herokuアカウント、Salesforceアカウントで登録できるので登録しましょう。
+
+![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161124_150554_12.jpg)
