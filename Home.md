@@ -4,7 +4,7 @@
 
 # connpass
 
-あとでリンクを貼る
+https://iotlt.connpass.com/event/45392/
 
 # 事前準備
 
