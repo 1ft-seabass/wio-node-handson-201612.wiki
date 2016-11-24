@@ -16,7 +16,7 @@ Wio Nodeのデバイスとアプリの設定は以下を参考に対応くださ
 
 **注意点としては、GoogleアカウントといったSNSログインをしてしまうと後々のトークン取得がやりづらいので、EmailとPasswordでサインアップしましょう！**
 
-[http://codezine.jp/article/detail/9654?p=2 スマホアプリから操作できて、Groveセンサーと繋げられる小型IoTデバイス「Wio Node」 (2/2)：CodeZine（コードジン）]
+[スマホアプリから操作できて、Groveセンサーと繋げられる小型IoTデバイス「Wio Node」 (2/2)：CodeZine（コードジン）](http://codezine.jp/article/detail/9654?p=2)
 
 ## enebularのアカウント登録をしましょう
 
