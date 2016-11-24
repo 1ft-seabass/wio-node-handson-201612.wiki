@@ -12,6 +12,8 @@
 
 Wio Nodeのデバイスとアプリの設定は以下を参考に対応ください。
 
+![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161124_145201_2.jpg)
+
 **注意点としては、GoogleアカウントといったSNSログインをしてしまうと後々のトークン取得がやりづらいので、EmailとPasswordでサインアップしましょう！**
 
 [Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (4/6)：CodeZine（コードジン）](http://codezine.jp/article/detail/9624?p=4)
