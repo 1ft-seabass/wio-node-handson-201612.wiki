@@ -8,7 +8,7 @@ https://iotlt.connpass.com/event/45392/
 
 # 事前準備
 
-## ノートPC
+## ノートPCを用意しましょう
 
 当日はWio Nodeへの給電とenebular(Node-RED)を楽しむためにノートPCを持参ください。
 
