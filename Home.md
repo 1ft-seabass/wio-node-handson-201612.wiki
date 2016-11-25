@@ -6,7 +6,7 @@
 
 https://iotlt.connpass.com/event/45392/
 
-# 事前準備
+# 事前準備（持ち込み枠・一般参加者へ）
 
 ## ノートPCを用意しましょう
 
