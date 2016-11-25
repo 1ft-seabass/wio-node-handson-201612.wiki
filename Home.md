@@ -8,6 +8,8 @@ https://iotlt.connpass.com/event/45392/
 
 # 事前準備（持ち込み枠・一般参加者へ）
 
+※最下部に持ち込み枠の方への追加情報もございます。持ち込み枠の方は合わせてご確認ください。
+
 ## ノートPCを用意しましょう
 
 当日はWio Nodeへの給電とenebular(Node-RED)を楽しむためにノートPCを持参ください。
@@ -40,7 +42,7 @@ https://enebular.com/
 
 ![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161124_150554_12.jpg)
 
-# 持ち込み枠の方
+# 持ち込み枠の方への追加情報
 
 持ち込み枠の方へのご連絡です。
 
