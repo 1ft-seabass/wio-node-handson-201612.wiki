@@ -14,7 +14,12 @@ https://iotlt.connpass.com/event/45392/
 
 ![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161125_110313_1.png)
 
-## W事前にWio Nodeをダウンロードしてのアカウントを作成ください。
+## 事前にWio Nodeをダウンロードしてのアカウントを作成ください。
+
+各アプリはこちらです。
+
+* [Wio - Google Play の Android アプリ](https://play.google.com/store/apps/details?id=cc.seeed.iot.ap&hl=ja)
+* [Wio Linkを App Store で](https://itunes.apple.com/jp/app/wio-link/id1054893491?mt=8)
 
 Wio Nodeのデバイスとアプリの設定は以下を参考に対応ください。
 
