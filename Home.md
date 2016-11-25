@@ -12,6 +12,8 @@ https://iotlt.connpass.com/event/45392/
 
 当日はWio Nodeへの給電とenebular(Node-RED)を楽しむためにノートPCを持参ください。
 
+![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/pose_necchuu_computer_woman.png)
+
 ## Wio Nodeのアカウントを作りましょう
 
 Wio Nodeのデバイスとアプリの設定は以下を参考に対応ください。
