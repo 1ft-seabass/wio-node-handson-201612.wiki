@@ -39,3 +39,21 @@ https://enebular.com/
 よりアカウント登録します。GitHubアカウント、Herokuアカウント、Salesforceアカウントで登録できるので登録しましょう。
 
 ![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161124_150554_12.jpg)
+
+# 持ち込み枠の方
+
+持ち込み枠の方へのご連絡です。
+
+まず、一般参加者の方には当日のハンズオンの機材は以下を考えています。
+
+* Wio Node x 1
+* Groveの入力 x 1（ボタン、光センサーを1つ）
+* Groveの出力 x 1（LED、LED Barを1つ）
+
+このあたりの機材を持参いただくとハンズオン進行に合わせやすい思いますので、どうぞよろしくおねがいします。
+
+また、Wio Nodeをすでに楽しまれている方にも、enebular（Node-RED）でのWio Nodeノードの操作 [node-red-contrib-wio-seeed]([WarriorRocker/node-red-contrib-wio-seeed: Wio Link Nodes using Grove modules for Node RED](https://github.com/WarriorRocker/node-red-contrib-wio-seeed)) でのIoT制御が楽しめる流れを作る予定です。
+
+* 参考資料
+    * [Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (1/6)：CodeZine（コードジン）](http://codezine.jp/article/detail/9624)
+    * [Node-REDでWio Node用Nodeがあったので使ってみたメモ – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/07/21/node-red-wio-seeed-first-contact/)
