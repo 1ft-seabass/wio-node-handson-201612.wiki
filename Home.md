@@ -14,7 +14,7 @@ https://iotlt.connpass.com/event/45392/
 
 ![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161125_110313_1.png)
 
-## Wio Nodeのアカウントを作りましょう
+## W事前にWio Nodeをダウンロードしてのアカウントを作成ください。
 
 Wio Nodeのデバイスとアプリの設定は以下を参考に対応ください。
 
