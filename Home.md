@@ -20,7 +20,7 @@ https://iotlt.connpass.com/event/45392/
 
 ## ノートPCを用意しましょう
 
-当日はWio Nodeへの給電とenebular(Node-RED)を楽しむためにノートPCを持参ください。
+当日はWio Nodeへの給電とenebular(Node-RED)を楽しむためにノートPCを持参ください。WiFiはございます。
 
 ![](https://github.com/1ft-seabass/wio-node-handson-201612/blob/master/image_20161125_110313_1.png)
 
