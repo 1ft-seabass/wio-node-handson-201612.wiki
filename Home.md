@@ -16,7 +16,7 @@ https://iotlt.connpass.com/event/45392/
 
 完全に同じではありませんが、当日と似た形でenebularを使ってWio Nodeと連携する流れを記事にして、enebularアドベントカレンダーさせていただきました。
 
-事前に見ていただけたら、雰囲気が分かりやすいかと思います！
+事前にご覧いただけるとより雰囲気が分かりやすいかと思います！
 
 [enebularでデータを取りやすいWio Nodeへのシンプルな取得方法 – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/12/03/enebular-wio-node-simple-flow/)
 
