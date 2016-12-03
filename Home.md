@@ -6,6 +6,8 @@
 
 https://iotlt.connpass.com/event/45392/
 
+----
+
 # 事前準備（持ち込み枠・一般参加者へ）
 
 [※最下部に持ち込み枠の方への追加情報もございます。持ち込み枠の方は合わせてご確認ください。](https://github.com/1ft-seabass/wio-node-handson-201612/wiki#%E6%8C%81%E3%81%A1%E8%BE%BC%E3%81%BF%E6%9E%A0%E3%81%AE%E6%96%B9%E3%81%B8%E3%81%AE%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1)
@@ -70,3 +72,9 @@ https://enebular.com/
     * [enebularでデータを取りやすいWio Nodeへのシンプルな取得方法 – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/12/03/enebular-wio-node-simple-flow/)
     * [Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (1/6)：CodeZine（コードジン）](http://codezine.jp/article/detail/9624)
     * [Node-REDでWio Node用Nodeがあったので使ってみたメモ – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/07/21/node-red-wio-seeed-first-contact/)
+
+----
+
+# 当日アジェンダ
+
+（当日にリンクが貼られます予定地です。）
