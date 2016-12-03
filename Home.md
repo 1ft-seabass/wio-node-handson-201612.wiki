@@ -10,6 +10,14 @@ https://iotlt.connpass.com/event/45392/
 
 [※最下部に持ち込み枠の方への追加情報もございます。持ち込み枠の方は合わせてご確認ください。](https://github.com/1ft-seabass/wio-node-handson-201612/wiki#%E6%8C%81%E3%81%A1%E8%BE%BC%E3%81%BF%E6%9E%A0%E3%81%AE%E6%96%B9%E3%81%B8%E3%81%AE%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1)
 
+## 2016/12/3追記
+
+完全に同じではありませんが、当日と似た形でenebularを使ってWio Nodeと連携する流れを記事にして、enebularアドベントカレンダーさせていただきました。
+
+事前に見ていただけたら、雰囲気が分かりやすいかと思います！
+
+[enebularでデータを取りやすいWio Nodeへのシンプルな取得方法 – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/12/03/enebular-wio-node-simple-flow/)
+
 ## ノートPCを用意しましょう
 
 当日はWio Nodeへの給電とenebular(Node-RED)を楽しむためにノートPCを持参ください。
@@ -54,8 +62,11 @@ https://enebular.com/
 
 このあたりの機材を持参いただくとハンズオン進行に合わせやすい思いますので、どうぞよろしくおねがいします。
 
-また、Wio Nodeをすでに楽しまれている方にも、enebular（Node-RED）でのWio Nodeノードの操作 [node-red-contrib-wio-seeed]([WarriorRocker/node-red-contrib-wio-seeed: Wio Link Nodes using Grove modules for Node RED](https://github.com/WarriorRocker/node-red-contrib-wio-seeed)) でのIoT制御が楽しめる流れを作る予定です。
+~~また、Wio Nodeをすでに楽しまれている方にも、enebular（Node-RED）でのWio Nodeノードの操作 [node-red-contrib-wio-seeed]([WarriorRocker/node-red-contrib-wio-seeed: Wio Link Nodes using Grove modules for Node RED](https://github.com/WarriorRocker/node-red-contrib-wio-seeed)) でのIoT制御が楽しめる流れを作る予定です。~~
+
+ハンズオンの流れを考慮して今回はデフォルトのNode-REDで使えるfunctionノードとhttp requestノードを中心にフローを作ることにしました。またenebularではDiscoveryFlowといって公開されたフローを持ってこれる機能があるので、それを使う予定です。
 
 * 参考資料
+    * [enebularでデータを取りやすいWio Nodeへのシンプルな取得方法 – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/12/03/enebular-wio-node-simple-flow/)
     * [Watson IoT PlatformとNode-REDで、Wio Nodeのセンサーデータ取得とデバイスへのデータ出力を体験してみよう (1/6)：CodeZine（コードジン）](http://codezine.jp/article/detail/9624)
     * [Node-REDでWio Node用Nodeがあったので使ってみたメモ – 1ft-seabass.jp.MEMO](http://www.1ft-seabass.jp/memo/2016/07/21/node-red-wio-seeed-first-contact/)
