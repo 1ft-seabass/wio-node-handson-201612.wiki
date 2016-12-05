@@ -81,3 +81,5 @@ https://enebular.com/
     * [https://enebular-uhuru.herokuapp.com/](https://enebular-uhuru.herokuapp.com/)
 * ダメだったときフロー
     * [[ダメだったときフロー]]
+* スライド
+    * https://docs.google.com/presentation/d/1B8rfl2FSF5vmi4lAzJFCwwfAIghmG1EfQX3i1xsAQYA/edit?usp=sharing
