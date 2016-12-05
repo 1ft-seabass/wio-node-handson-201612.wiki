@@ -77,4 +77,5 @@ https://enebular.com/
 
 # 当日アジェンダ
 
-（当日にリンクが貼られます予定地です。）
+* enebular（今回用）
+    * [https://enebular-uhuru.herokuapp.com/](https://enebular-uhuru.herokuapp.com/)
